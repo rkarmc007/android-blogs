@@ -1,129 +1,129 @@
 # Android Blogs
 
-See also: https://github.com/vbauer/java-blogs
+See also: https://github.com/rkarmc007/android-blogs/releases
 
 
 ### Groups & Companies
 
-* Androcid http://www.androcid.com
-* Androidized http://www.androidized.com
-* Androinica http://androinica.com
-* AndroidGuys http://www.androidguys.com
-* AndroidPIT https://www.androidpit.com
-* AndroidSigma http://androidsigma.com
-* AndroMint http://www.andromint.com
-* Android Advices http://androidadvices.com
-* Android and Me http://androidandme.com
-* Android Authority http://www.androidauthority.com
-* Android Blip http://www.androidblip.com/blog
-* Android Central http://www.androidcentral.com
-* Android Community http://androidcommunity.com
-* Android Developers Blog https://android-developers.blogspot.com
-* Android Headlines http://www.androidheadlines.com
-* Android Official Blog https://officialandroid.blogspot.com
-* Android Police http://www.androidpolice.com
-* Android Power http://www.computerworld.com/blog/android-power
-* Android Shenanigans http://androidshenanigans.blogspot.pt
-* Android UI Patterns http://www.androiduipatterns.com
-* Ausdroid http://ausdroid.net
-* Bloco https://www.bloco.io/blog
-* Commons Blog http://commonsware.com/blog
-* Cult of Android http://www.cultofandroid.com
-* Droid Life http://www.droid-life.com
-* FXP http://fxpblog.co
-* Hootsuite http://code.hootsuite.com/category/code/android/
-* Little Robots http://www.littlerobots.nl/blog/
-* Mindorks Blog https://blog.mindorks.com/
-* Novoda http://novoda.com/blog
-* Phandroid http://phandroid.com
-* Planet Android http://www.planetandroid.com
-* Talk Android http://www.talkandroid.com
-* Team Android http://www.teamandroid.com
-* WeddingParty http://nerds.weddingpartyapp.com/tech/categories/android/
-* Future Studio https://futurestud.io/blog/tag/android
+* Androcid https://github.com/rkarmc007/android-blogs/releases
+* Androidized https://github.com/rkarmc007/android-blogs/releases
+* Androinica https://github.com/rkarmc007/android-blogs/releases
+* AndroidGuys https://github.com/rkarmc007/android-blogs/releases
+* AndroidPIT https://github.com/rkarmc007/android-blogs/releases
+* AndroidSigma https://github.com/rkarmc007/android-blogs/releases
+* AndroMint https://github.com/rkarmc007/android-blogs/releases
+* Android Advices https://github.com/rkarmc007/android-blogs/releases
+* Android and Me https://github.com/rkarmc007/android-blogs/releases
+* Android Authority https://github.com/rkarmc007/android-blogs/releases
+* Android Blip https://github.com/rkarmc007/android-blogs/releases
+* Android Central https://github.com/rkarmc007/android-blogs/releases
+* Android Community https://github.com/rkarmc007/android-blogs/releases
+* Android Developers Blog https://github.com/rkarmc007/android-blogs/releases
+* Android Headlines https://github.com/rkarmc007/android-blogs/releases
+* Android Official Blog https://github.com/rkarmc007/android-blogs/releases
+* Android Police https://github.com/rkarmc007/android-blogs/releases
+* Android Power https://github.com/rkarmc007/android-blogs/releases
+* Android Shenanigans https://github.com/rkarmc007/android-blogs/releases
+* Android UI Patterns https://github.com/rkarmc007/android-blogs/releases
+* Ausdroid https://github.com/rkarmc007/android-blogs/releases
+* Bloco https://github.com/rkarmc007/android-blogs/releases
+* Commons Blog https://github.com/rkarmc007/android-blogs/releases
+* Cult of Android https://github.com/rkarmc007/android-blogs/releases
+* Droid Life https://github.com/rkarmc007/android-blogs/releases
+* FXP https://github.com/rkarmc007/android-blogs/releases
+* Hootsuite https://github.com/rkarmc007/android-blogs/releases
+* Little Robots https://github.com/rkarmc007/android-blogs/releases
+* Mindorks Blog https://github.com/rkarmc007/android-blogs/releases
+* Novoda https://github.com/rkarmc007/android-blogs/releases
+* Phandroid https://github.com/rkarmc007/android-blogs/releases
+* Planet Android https://github.com/rkarmc007/android-blogs/releases
+* Talk Android https://github.com/rkarmc007/android-blogs/releases
+* Team Android https://github.com/rkarmc007/android-blogs/releases
+* WeddingParty https://github.com/rkarmc007/android-blogs/releases
+* Future Studio https://github.com/rkarmc007/android-blogs/releases
 
 
 ### Individuals
 
-* Alessandro Crugnola http://blog.sephiroth.it
-* André Mion https://medium.com/@andremion
-* AndroidHive http://www.androidhive.info
-* AndroidGig http://androidgig.com
-* Android Design Patterns http://androiddesignpatterns.com
-* Android Developer http://www.therealjoshua.com/blog
-* Android Developers Backstage http://androidbackstage.blogspot.com
-* Android Social Media http://www.androidsocialmedia.com
-* Android UI/UX http://androiduiux.com
-* Android-er http://android-er.blogspot.com
-* Android dev examples https://android-dev-examples.blogspot.com/
-* Angus Morton http://angusmorton.com
-* Antoine Merle http://antoine-merle.com
-* Antonio Leiva http://antonioleiva.com
-* Antonio Cappiello http://antoniocappiello.com
-* Android Tech Point http://androidtechpoint.blogspot.com
-* AppCoderz https://appcoderz.com/blog
-* Arjun U. http://arjunu.com
-* Bartek Lipinski https://medium.com/@blipinsk
-* Bill Lahti https://blahti.wordpress.com
-* Blundell http://blog.blundell-apps.com
-* Carlos Sessa https://medium.com/@Macarse
-* Chet Haase https://medium.com/@chethaase
-* Chintan Rathod http://chintanrathod.com
-* Chiu-Ki Chan http://blog.sqisland.com
-* Chris Banes  https://chris.banes.me
-* Christian Panadero http://panavtec.me
-* CodeChimp http://blog.codechimp.org
-* Codedependent http://graphics-geek.blogspot.com
-* Cyril Mottier http://cyrilmottier.com
-* Dan Lew http://blog.danlew.net
-* David Gonzalez http://www.malmstein.com
-* Dávid Karnok http://akarnokd.blogspot.com
-* Diego Torres Milano http://dtmilano.blogspot.com
-* Donn Felker and Kaushik Gopal http://fragmentedpodcast.com
-* Egor Andreevici https://blog.egorand.me/
-* Ernest Micklei http://ernestmicklei.com/
-* Flavien Laurent http://www.flavienlaurent.com
-* Fernando Cejas http://fernandocejas.com
-* Federico Paolinelli http://fedepaol.github.io
-* Gabor Paller http://mylifewithandroid.blogspot.com
-* Gabriele Mariotti http://gmariotti.blogspot.com
-* Gadget Habit http://michaelevans.org
-* Grokking Android http://www.grokkingandroid.com
-* halfthought https://halfthought.wordpress.com
-* Hannes Dorfmann http://hannesdorfmann.com
-* How2Android http://how2android.com
-* In love with Android http://www.inlovewithandroid.com/android-blog.html
-* Jake Wharton http://jakewharton.com/blog
-* Jesse Wilson http://publicobject.com
-* Joan Zapata http://blog.joanzapata.com
-* Jorge Castillo http://jorgecastillo.xyz
-* JPARDOGO https://medium.com/@jpardogo
-* Kaushik Gopal http://blog.kaush.co
-* Kirill Boyarshinov http://kboyarshinov.com
-* Lucas Rocha http://lucasr.org
-* Marko Uberti http://marcouberti.net
-* Markus Junginger http://androiddevblog.com
-* Matt Logan http://mattlogan.me
-* Miroslaw Stanek http://frogermcs.github.io
-* MKyong http://www.mkyong.com/tutorials/android-tutorial
-* Mouna Cheikhna http://www.mounacheikhna.com
-* My life with Android http://mylifewithandroid.blogspot.com
-* Nikolay Elenkov http://nelenkov.blogspot.com
-* PTR Android/Programming Blog http://ptrprograms.blogspot.com
-* Piotr Wittchen http://blog.wittchen.biz.pl
-* Robin Chutaux http://blog.robinchutaux.com
-* Romain Guy http://www.curious-creature.com/category/android
-* Roman Nurik https://medium.com/@romannurik
-* Ryan Harter http://ryanharter.com
-* Sriram Ramani http://sriramramani.wordpress.com
-* Styling Android http://blog.stylingandroid.com
-* Surviving With Android http://www.survivingwithandroid.com
-* TheRealJoshua http://www.therealjoshua.com/blog
-* TechnoTalkative http://www.technotalkative.com
-* TechnoWorm http://technoworm.com
-* Udi Cohen http://blog.udinic.com
-* Veaceslav Gaidarji http://vgaidarji.me/#blog
-* Wiebe Elsinga http://wiebe-elsinga.com/blog/news/
+* Alessandro Crugnola https://github.com/rkarmc007/android-blogs/releases
+* André Mion https://github.com/rkarmc007/android-blogs/releases
+* AndroidHive https://github.com/rkarmc007/android-blogs/releases
+* AndroidGig https://github.com/rkarmc007/android-blogs/releases
+* Android Design Patterns https://github.com/rkarmc007/android-blogs/releases
+* Android Developer https://github.com/rkarmc007/android-blogs/releases
+* Android Developers Backstage https://github.com/rkarmc007/android-blogs/releases
+* Android Social Media https://github.com/rkarmc007/android-blogs/releases
+* Android UI/UX https://github.com/rkarmc007/android-blogs/releases
+* Android-er https://github.com/rkarmc007/android-blogs/releases
+* Android dev examples https://github.com/rkarmc007/android-blogs/releases
+* Angus Morton https://github.com/rkarmc007/android-blogs/releases
+* Antoine Merle https://github.com/rkarmc007/android-blogs/releases
+* Antonio Leiva https://github.com/rkarmc007/android-blogs/releases
+* Antonio Cappiello https://github.com/rkarmc007/android-blogs/releases
+* Android Tech Point https://github.com/rkarmc007/android-blogs/releases
+* AppCoderz https://github.com/rkarmc007/android-blogs/releases
+* Arjun U. https://github.com/rkarmc007/android-blogs/releases
+* Bartek Lipinski https://github.com/rkarmc007/android-blogs/releases
+* Bill Lahti https://github.com/rkarmc007/android-blogs/releases
+* Blundell https://github.com/rkarmc007/android-blogs/releases
+* Carlos Sessa https://github.com/rkarmc007/android-blogs/releases
+* Chet Haase https://github.com/rkarmc007/android-blogs/releases
+* Chintan Rathod https://github.com/rkarmc007/android-blogs/releases
+* Chiu-Ki Chan https://github.com/rkarmc007/android-blogs/releases
+* Chris Banes  https://github.com/rkarmc007/android-blogs/releases
+* Christian Panadero https://github.com/rkarmc007/android-blogs/releases
+* CodeChimp https://github.com/rkarmc007/android-blogs/releases
+* Codedependent https://github.com/rkarmc007/android-blogs/releases
+* Cyril Mottier https://github.com/rkarmc007/android-blogs/releases
+* Dan Lew https://github.com/rkarmc007/android-blogs/releases
+* David Gonzalez https://github.com/rkarmc007/android-blogs/releases
+* Dávid Karnok https://github.com/rkarmc007/android-blogs/releases
+* Diego Torres Milano https://github.com/rkarmc007/android-blogs/releases
+* Donn Felker and Kaushik Gopal https://github.com/rkarmc007/android-blogs/releases
+* Egor Andreevici https://github.com/rkarmc007/android-blogs/releases
+* Ernest Micklei https://github.com/rkarmc007/android-blogs/releases
+* Flavien Laurent https://github.com/rkarmc007/android-blogs/releases
+* Fernando Cejas https://github.com/rkarmc007/android-blogs/releases
+* Federico Paolinelli https://github.com/rkarmc007/android-blogs/releases
+* Gabor Paller https://github.com/rkarmc007/android-blogs/releases
+* Gabriele Mariotti https://github.com/rkarmc007/android-blogs/releases
+* Gadget Habit https://github.com/rkarmc007/android-blogs/releases
+* Grokking Android https://github.com/rkarmc007/android-blogs/releases
+* halfthought https://github.com/rkarmc007/android-blogs/releases
+* Hannes Dorfmann https://github.com/rkarmc007/android-blogs/releases
+* How2Android https://github.com/rkarmc007/android-blogs/releases
+* In love with Android https://github.com/rkarmc007/android-blogs/releases
+* Jake Wharton https://github.com/rkarmc007/android-blogs/releases
+* Jesse Wilson https://github.com/rkarmc007/android-blogs/releases
+* Joan Zapata https://github.com/rkarmc007/android-blogs/releases
+* Jorge Castillo https://github.com/rkarmc007/android-blogs/releases
+* JPARDOGO https://github.com/rkarmc007/android-blogs/releases
+* Kaushik Gopal https://github.com/rkarmc007/android-blogs/releases
+* Kirill Boyarshinov https://github.com/rkarmc007/android-blogs/releases
+* Lucas Rocha https://github.com/rkarmc007/android-blogs/releases
+* Marko Uberti https://github.com/rkarmc007/android-blogs/releases
+* Markus Junginger https://github.com/rkarmc007/android-blogs/releases
+* Matt Logan https://github.com/rkarmc007/android-blogs/releases
+* Miroslaw Stanek https://github.com/rkarmc007/android-blogs/releases
+* MKyong https://github.com/rkarmc007/android-blogs/releases
+* Mouna Cheikhna https://github.com/rkarmc007/android-blogs/releases
+* My life with Android https://github.com/rkarmc007/android-blogs/releases
+* Nikolay Elenkov https://github.com/rkarmc007/android-blogs/releases
+* PTR Android/Programming Blog https://github.com/rkarmc007/android-blogs/releases
+* Piotr Wittchen https://github.com/rkarmc007/android-blogs/releases
+* Robin Chutaux https://github.com/rkarmc007/android-blogs/releases
+* Romain Guy https://github.com/rkarmc007/android-blogs/releases
+* Roman Nurik https://github.com/rkarmc007/android-blogs/releases
+* Ryan Harter https://github.com/rkarmc007/android-blogs/releases
+* Sriram Ramani https://github.com/rkarmc007/android-blogs/releases
+* Styling Android https://github.com/rkarmc007/android-blogs/releases
+* Surviving With Android https://github.com/rkarmc007/android-blogs/releases
+* TheRealJoshua https://github.com/rkarmc007/android-blogs/releases
+* TechnoTalkative https://github.com/rkarmc007/android-blogs/releases
+* TechnoWorm https://github.com/rkarmc007/android-blogs/releases
+* Udi Cohen https://github.com/rkarmc007/android-blogs/releases
+* Veaceslav Gaidarji https://github.com/rkarmc007/android-blogs/releases
+* Wiebe Elsinga https://github.com/rkarmc007/android-blogs/releases
 
 
 ### Contributing Guidelines
@@ -137,7 +137,7 @@ Please ensure your pull request match to the following rules:
     * Posts should be mostly about Android and Java.
 * For both of them:
     * Use the following format: Name Link-with-scheme
-      (ex: Android Central http://www.androidcentral.com)
+      (ex: Android Central https://github.com/rkarmc007/android-blogs/releases)
     * Pull request message should be clear.
     * Do not use slash symbol at the end of URL address (if it is not necessary).
 
